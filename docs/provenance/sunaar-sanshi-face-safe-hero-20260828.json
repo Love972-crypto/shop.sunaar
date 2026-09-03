@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-08-28T16:13:12+05:30",
+  "purpose": "Face-safe desktop reframe of the Sunaar storefront opening film",
+  "supersedes": "docs/provenance/sunaar-sanshi-hero-20260828.json",
+  "userSuppliedCampaignSource": {
+    "originalPath": "C:/Users/lovrpreet singh/Downloads/WhatsApp Video 2026-08-23 at 12.37.58.mp4",
+    "frozenPath": ".media/video/video_004.mp4",
+    "bytes": 75326825,
+    "sha256": "c6e7ca8c2196637c6298e368f5139c2b01eee57940a3065d3843c6619e96d33c",
+    "layout": "The left 960x1080 half is clean model footage; the removed right half is a promotional card."
+  },
+  "desktopDerivative": {
+    "path": "public/videos/sunaar-hero-v3/hero-autoplay-desktop-sanshi-face-safe-v3.mp4",
+    "mediaLedgerPath": ".media/video/video_007.mp4",
+    "bytes": 5198247,
+    "sha256": "a6d317d71d3cd8a57892bb5d60179bc8c063d064168671dd117e6e56d96b0897",
+    "transform": {
+      "sourceCrop": {
+        "x": 0,
+        "width": 960,
+        "height": 540,
+        "removedContent": "right-side promotional card"
+      },
+      "shotAwareVerticalOffsets": [
+        { "startSeconds": 0, "endSeconds": 1.166667, "y": 40, "intent": "portrait" },
+        { "startSeconds": 1.166667, "endSeconds": 2.083333, "y": 270, "intent": "bangle macro" },
+        { "startSeconds": 2.083333, "endSeconds": 3.25, "y": 48, "intent": "portrait" },
+        { "startSeconds": 3.25, "endSeconds": 4.666667, "y": 56, "intent": "portrait" },
+        { "startSeconds": 4.666667, "endSeconds": 5.916667, "y": 270, "intent": "bangle macro" },
+        { "startSeconds": 5.916667, "endSeconds": 7.083333, "y": 32, "intent": "bridal portrait" },
+        { "startSeconds": 7.083333, "endSeconds": 8.041667, "y": 24, "intent": "profile portrait" },
+        { "startSeconds": 8.041667, "endSeconds": 8.958333, "y": 270, "intent": "ring macro" },
+        { "startSeconds": 8.958333, "endSeconds": 9.45, "y": 36, "intent": "clean rose portrait finale" }
+      ],
+      "ending": "Source ends at 9.45 seconds, before the hand obscures the model's face.",
+      "timing": "The selected 9.45-second source window is retimed by 100/63 to exactly 15 seconds and interpolated to 30 fps.",
+      "audio": "removed",
+      "encoding": "H.264 High, yuv420p, BT.709, two-pass 2800 kbps, fast-start"
+    },
+    "output": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "frames": 450,
+      "durationSeconds": 15,
+      "audioStreams": 0
+    },
+    "generationStatus": "deterministic reframe of user-supplied footage; no generative model used"
+  },
+  "mobileDerivative": {
+    "path": "public/videos/sunaar-hero-v3/hero-autoplay-mobile-preview-v3.mp4",
+    "bytes": 2795612,
+    "sha256": "5500d34c4a3a1ca9be8702bc3006bfefff4036498c6aba738cc08a90cc389e78",
+    "status": "byte-identical versioned copy of the approved mobile hero; mobile behavior is unchanged"
+  },
+  "desktopFallbacks": [
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-01-v4.webp",
+      "mediaLedgerPath": ".media/images/image_014.webp",
+      "timeSeconds": 0.2,
+      "sha256": "2e8bc40f1cfeaa3eee284cd2781bef7fc44262f93a2d4afb971fc9346cf033f7"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-02-v4.webp",
+      "mediaLedgerPath": ".media/images/image_015.webp",
+      "timeSeconds": 2.7,
+      "sha256": "82d3310f2160c7eff2995fa586647880a04a2359bf05203f8dfbce9991fa6b43"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-03-v4.webp",
+      "mediaLedgerPath": ".media/images/image_016.webp",
+      "timeSeconds": 6,
+      "sha256": "ad6a9ea469856acbbefe413c45a8bcb1690db06f78579396b77ab7dcf5ad009d"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-04-v4.webp",
+      "mediaLedgerPath": ".media/images/image_017.webp",
+      "timeSeconds": 10.2,
+      "sha256": "ecc9a4fee293d305fb2eba9c5c35f0c005770c88c0af5db23c91d82fbb4904ad"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-05-v4.webp",
+      "mediaLedgerPath": ".media/images/image_018.webp",
+      "timeSeconds": 14.5,
+      "sha256": "949422be539038c0e098c2af11c6351843bf276c0d85dc4f319275c29bf0159b"
+    }
+  ],
+  "safety": {
+    "liveOfferTextCarriedIntoStorefrontVideo": false,
+    "sourceAudioCarriedIntoStorefrontVideo": false,
+    "modelFaceVisibleAcrossPortraitBeats": true,
+    "handObscuredFinaleRemoved": true,
+    "paymentOrAvailabilityClaimAdded": false
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-08-29T00:00:00+05:30",
+  "status": "local-demo",
+  "purpose": "Continuous desktop hero film for the Sunaar jewellery storefront",
+  "supersedes": "docs/provenance/sunaar-hyperframes-desktop-hero-20260828.json",
+  "generation": {
+    "provider": "Higgsfield",
+    "model": "Cinema Studio Video 2",
+    "modelId": "cinematic_studio_video_v2",
+    "jobId": "db298330-334a-46e3-ae2a-ef4a6a6ab630",
+    "creditsUsed": 8,
+    "aspectRatio": "16:9",
+    "durationRequestedSeconds": 8,
+    "sound": false
+  },
+  "approvedInputs": [
+    {
+      "role": "start_image",
+      "path": "public/images/sunaar/flow-hero-inputs-v1/sunaar-talwarsons-first-frame-sharp-profile-v2.png",
+      "bytes": 2431853,
+      "sha256": "08f6395d1877b416ed551b9f75e27768fbfdb5ee9bb6cdf20b73c4a3cc0754a5"
+    },
+    {
+      "role": "end_image",
+      "path": "public/images/sunaar/flow-hero-inputs-v1/sunaar-talwarsons-end-frame-sharp-profile-v2.png",
+      "bytes": 2329523,
+      "sha256": "0dd7808a151a42403e635211fb15677fc85b417e30ff7c2fd3db7af44ec7e226"
+    }
+  ],
+  "sourceMaster": {
+    "path": "media/hero-source/higgsfield-cinema-studio-sharp-profile-v2-original.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "frames": 193,
+    "durationSeconds": 8.041667,
+    "audio": false,
+    "fastStart": true,
+    "bytes": 6285493,
+    "sha256": "0d727d1adaa19aac65ad07f2d2bf038cbf400b7d3cb4a7b39ad365289de70ddd"
+  },
+  "storefrontDelivery": {
+    "path": "public/videos/sunaar-hero-v5/hero-cinema-studio-sharp-profile-v2.mp4",
+    "url": "/videos/sunaar-hero-v5/hero-cinema-studio-sharp-profile-v2.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "frames": 193,
+    "durationSeconds": 8.041667,
+    "audio": false,
+    "fastStart": true,
+    "encoding": "libx264 slow, CRF 20",
+    "sourceSimilaritySsim": 0.991156,
+    "bytes": 1528906,
+    "sha256": "f68077014baf686a9d114750099af5d6e3cefabfda905ef63f82f21050dc74eb"
+  },
+  "runtime": {
+    "desktopBehavior": "loops while the hero is visible and pauses offscreen",
+    "nativeScroll": true,
+    "scrollTrap": false,
+    "mobileAssetChanged": false,
+    "reducedMotionFallbackPreserved": true,
+    "deploymentPerformed": false
+  },
+  "safety": {
+    "syntheticFilm": true,
+    "exactReferenceFaceCopied": false,
+    "livePaymentOrAvailabilityClaimAdded": false,
+    "makingChargeClaim": "0% Making Charges* on selected antique designs; showroom confirmation required"
+  }
+}

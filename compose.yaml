@@ -1,0 +1,39 @@
+name: sunaar-local
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: sunaar
+      MYSQL_USER: sunaar
+      MYSQL_PASSWORD: sunaar_local_only
+      MYSQL_ROOT_PASSWORD: sunaar_root_local_only
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - sunaar_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-usunaar", "-psunaar_local_only"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 15s
+
+  mailpit:
+    image: axllent/mailpit:v1.30.6
+    restart: unless-stopped
+    environment:
+      MP_DATABASE: /data/mailpit.db
+      MP_DISABLE_VERSION_CHECK: "true"
+      MP_MAX_MESSAGES: "500"
+      MP_MAX_AGE: 7d
+    ports:
+      - "127.0.0.1:1025:1025"
+      - "127.0.0.1:8025:8025"
+    volumes:
+      - sunaar_mailpit:/data
+
+volumes:
+  sunaar_mysql:
+  sunaar_mailpit:

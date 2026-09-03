@@ -1,0 +1,564 @@
+{
+  "generatedAt": "2026-08-27T08:40:33.427Z",
+  "count": 62,
+  "products": [
+    {
+      "id": "sun-001",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/01.webp",
+      "full": "/images/sunaar/products/sun-001-full.webp",
+      "detail": "/images/sunaar/products/sun-001-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "cff73b8c32eb43f01497688c354f0806e35f0a3c58dd54113acc80c7c4bd835b"
+    },
+    {
+      "id": "sun-002",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/02.webp",
+      "full": "/images/sunaar/products/sun-002-full.webp",
+      "detail": "/images/sunaar/products/sun-002-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "6ca916007c43c7a6f7534144d89cdc1172861cc732e25ebb4b1663a7e32853f4"
+    },
+    {
+      "id": "sun-003",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/03.webp",
+      "full": "/images/sunaar/products/sun-003-full.webp",
+      "detail": "/images/sunaar/products/sun-003-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "7029e91973ea58543efa5891ff307f59da35fc89bbbe5b631eed36bfdfd888d6"
+    },
+    {
+      "id": "sun-004",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/04.webp",
+      "full": "/images/sunaar/products/sun-004-full.webp",
+      "detail": "/images/sunaar/products/sun-004-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "53d170fbf234d2d8c3a6c00ab2172a8979ef16ed1e620b628d368acf6c6241f1"
+    },
+    {
+      "id": "sun-005",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/05.webp",
+      "full": "/images/sunaar/products/sun-005-full.webp",
+      "detail": "/images/sunaar/products/sun-005-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "7179be8a3b3ac0ff343e445c6d9459761950a33d87f6f2c2f5e0270ce12bfda2"
+    },
+    {
+      "id": "sun-006",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/06.webp",
+      "full": "/images/sunaar/products/sun-006-full.webp",
+      "detail": "/images/sunaar/products/sun-006-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "6e217deade1189165e7d089b9b542d34d12b97c79220e1c012448c183b4d633f"
+    },
+    {
+      "id": "sun-007",
+      "collectionSlug": "turkish-treasure",
+      "source": "/images/sunaar/collections/turkish-treasure/07.webp",
+      "full": "/images/sunaar/products/sun-007-full.webp",
+      "detail": "/images/sunaar/products/sun-007-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "39d3c7176049b6abc85da578471a2702f6adea9d99eebb505921d84984cb1b06"
+    },
+    {
+      "id": "sun-008",
+      "collectionSlug": "swarna-mohini",
+      "source": "/images/sunaar/collections/swarna-mohini/01.webp",
+      "full": "/images/sunaar/products/sun-008-full.webp",
+      "detail": "/images/sunaar/products/sun-008-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "813e68da73f959df9379c8e7d0170b18a7f1333246e0a303b65cc5566365a330"
+    },
+    {
+      "id": "sun-009",
+      "collectionSlug": "swarna-mohini",
+      "source": "/images/sunaar/collections/swarna-mohini/02.webp",
+      "full": "/images/sunaar/products/sun-009-full.webp",
+      "detail": "/images/sunaar/products/sun-009-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "f5484f68d4dfe2c5728acaff13cea95bf65b4be985fe0a8222eb8f69dd1076bd"
+    },
+    {
+      "id": "sun-010",
+      "collectionSlug": "swarna-mohini",
+      "source": "/images/sunaar/collections/swarna-mohini/03.webp",
+      "full": "/images/sunaar/products/sun-010-full.webp",
+      "detail": "/images/sunaar/products/sun-010-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "81d1a876776c746de8d9fa84ed0cfa1dfb01160a371f00c9e15b6064d487b0c8"
+    },
+    {
+      "id": "sun-011",
+      "collectionSlug": "swarna-mohini",
+      "source": "/images/sunaar/collections/swarna-mohini/04.webp",
+      "full": "/images/sunaar/products/sun-011-full.webp",
+      "detail": "/images/sunaar/products/sun-011-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "6b8c2403dce3eda7cec6cc258a51039f62e6d157d49ee31321fa918900f0e000"
+    },
+    {
+      "id": "sun-012",
+      "collectionSlug": "swarna-mohini",
+      "source": "/images/sunaar/collections/swarna-mohini/05.webp",
+      "full": "/images/sunaar/products/sun-012-full.webp",
+      "detail": "/images/sunaar/products/sun-012-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "f83045baa182aa13a3b07f00eba546b49b867b95d979843422e77dc149f86265"
+    },
+    {
+      "id": "sun-013",
+      "collectionSlug": "swarna-mohini",
+      "source": "/images/sunaar/collections/swarna-mohini/06.webp",
+      "full": "/images/sunaar/products/sun-013-full.webp",
+      "detail": "/images/sunaar/products/sun-013-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "5b879e5f5e2567365c8fe697730fd47f01bafd79bf7b2272ef09271915084f5c"
+    },
+    {
+      "id": "sun-014",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/01.webp",
+      "full": "/images/sunaar/products/sun-014-full.webp",
+      "detail": "/images/sunaar/products/sun-014-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "4d1b55d16c5115c9207a839195aceabf5303f89e445ae0e39b82d7055c6efdd4"
+    },
+    {
+      "id": "sun-015",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/02.webp",
+      "full": "/images/sunaar/products/sun-015-full.webp",
+      "detail": "/images/sunaar/products/sun-015-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "6b517d6b8f1e0f15a9b189e982711f8d096d89a9078e44d0cbb8617a9b2abfc4"
+    },
+    {
+      "id": "sun-016",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/03.webp",
+      "full": "/images/sunaar/products/sun-016-full.webp",
+      "detail": "/images/sunaar/products/sun-016-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "e065cfcb2cd3bc144e29b804233f3fbdc90714e837ed08202031df3990979bdb"
+    },
+    {
+      "id": "sun-017",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/04.webp",
+      "full": "/images/sunaar/products/sun-017-full.webp",
+      "detail": "/images/sunaar/products/sun-017-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "67be2f1e4df25f58fc6ff7cf13fd32fc37f32037d7204002800aa26016225e9e"
+    },
+    {
+      "id": "sun-018",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/05.webp",
+      "full": "/images/sunaar/products/sun-018-full.webp",
+      "detail": "/images/sunaar/products/sun-018-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "d7a7bd05d46217dcbaaab72ea2dab25e068dc0f026d396db79f2fc4b3e6571cf"
+    },
+    {
+      "id": "sun-019",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/06.webp",
+      "full": "/images/sunaar/products/sun-019-full.webp",
+      "detail": "/images/sunaar/products/sun-019-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "4597b5c888d99f2d54e524a53be5bab3a80e0c7cb42ae24dd930934b21a886bd"
+    },
+    {
+      "id": "sun-020",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/07.webp",
+      "full": "/images/sunaar/products/sun-020-full.webp",
+      "detail": "/images/sunaar/products/sun-020-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "629ecdd0dd52b39c3be12ff433a816b963dea7923d33b56f61ded58fe387c590"
+    },
+    {
+      "id": "sun-021",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/08.webp",
+      "full": "/images/sunaar/products/sun-021-full.webp",
+      "detail": "/images/sunaar/products/sun-021-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "72009199197a829277dc0cea9aad95cc72cfe91425ecbd0a7f92c84466f2c57a"
+    },
+    {
+      "id": "sun-022",
+      "collectionSlug": "luxe-gents",
+      "source": "/images/sunaar/collections/luxe-gents/09.webp",
+      "full": "/images/sunaar/products/sun-022-full.webp",
+      "detail": "/images/sunaar/products/sun-022-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "9837fac4f56f7ffae13eaac91f5709fa9414f2cb537340eeffa11628cf4ed0ee"
+    },
+    {
+      "id": "sun-023",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/01.webp",
+      "full": "/images/sunaar/products/sun-023-full.webp",
+      "detail": "/images/sunaar/products/sun-023-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "dc32e5c192aade2cb5b83c0125c27f024ce284f8d7fcc9b6941e5380fb65ac3e"
+    },
+    {
+      "id": "sun-024",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/02.webp",
+      "full": "/images/sunaar/products/sun-024-full.webp",
+      "detail": "/images/sunaar/products/sun-024-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "09162ad0e284e167f398d2a2f244a30349e5a8deb8d8cbbb2813b7c13f1e5702"
+    },
+    {
+      "id": "sun-025",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/03.webp",
+      "full": "/images/sunaar/products/sun-025-full.webp",
+      "detail": "/images/sunaar/products/sun-025-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "b690e8ef486f167bbfe22b6fb89b776dfb91af13d3c45d440cde5fb6234ff4ba"
+    },
+    {
+      "id": "sun-026",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/04.webp",
+      "full": "/images/sunaar/products/sun-026-full.webp",
+      "detail": "/images/sunaar/products/sun-026-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "d159f028decdbcd0a4228e21245f031c2978e0ac75ba3c30e93bef51c042ac61"
+    },
+    {
+      "id": "sun-027",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/05.webp",
+      "full": "/images/sunaar/products/sun-027-full.webp",
+      "detail": "/images/sunaar/products/sun-027-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "93812b14fe33667fc91cbb28c088cefeed78386b32724925f6358f2e4307ba9d"
+    },
+    {
+      "id": "sun-028",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/06.webp",
+      "full": "/images/sunaar/products/sun-028-full.webp",
+      "detail": "/images/sunaar/products/sun-028-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "ab5965da900daf1c50c3a6560457e3085318a45517e5bc4d17531508f90c647b"
+    },
+    {
+      "id": "sun-029",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/07.webp",
+      "full": "/images/sunaar/products/sun-029-full.webp",
+      "detail": "/images/sunaar/products/sun-029-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "0e94723a2933ab4b58a6ec0bf2231ed2212d2693e2e3a5b5ab35716449d5ea60"
+    },
+    {
+      "id": "sun-030",
+      "collectionSlug": "mangalam",
+      "source": "/images/sunaar/collections/mangalam/08.webp",
+      "full": "/images/sunaar/products/sun-030-full.webp",
+      "detail": "/images/sunaar/products/sun-030-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "ce64801cbc1668540f5a7ca9c03147c6549b1d07d2cbda42923346605cc42f93"
+    },
+    {
+      "id": "sun-031",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/01.webp",
+      "full": "/images/sunaar/products/sun-031-full.webp",
+      "detail": "/images/sunaar/products/sun-031-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "cdd1ecec05c770859f9d05be5caf65bf5a46fe15d64b40d44c933f855dc293c3"
+    },
+    {
+      "id": "sun-032",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/02.webp",
+      "full": "/images/sunaar/products/sun-032-full.webp",
+      "detail": "/images/sunaar/products/sun-032-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "575e839555e277da4d9fcd7ed771cf463a42f462cdd097974f6add966ba69033"
+    },
+    {
+      "id": "sun-033",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/03.webp",
+      "full": "/images/sunaar/products/sun-033-full.webp",
+      "detail": "/images/sunaar/products/sun-033-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "388a6771e64887c5fc20de75d1f0302f806ff551297167a0b9c547d7a0c6b44d"
+    },
+    {
+      "id": "sun-034",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/04.webp",
+      "full": "/images/sunaar/products/sun-034-full.webp",
+      "detail": "/images/sunaar/products/sun-034-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "2c54d55eb19f93354a999b2401d524f51ae1337477d7abebe5ec53ec3bd3b199"
+    },
+    {
+      "id": "sun-035",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/05.webp",
+      "full": "/images/sunaar/products/sun-035-full.webp",
+      "detail": "/images/sunaar/products/sun-035-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "e0fb5b8d36df50054c17d25b034b989b30feb62ad8c4389e22b780ca29fb6777"
+    },
+    {
+      "id": "sun-036",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/06.webp",
+      "full": "/images/sunaar/products/sun-036-full.webp",
+      "detail": "/images/sunaar/products/sun-036-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "93793e6f6f47892c036f7a78aae93477e680676ff7c1bc5014ed0d1c9bd57f22"
+    },
+    {
+      "id": "sun-037",
+      "collectionSlug": "bridal-edit",
+      "source": "/images/sunaar/collections/bridal-edit/07.webp",
+      "full": "/images/sunaar/products/sun-037-full.webp",
+      "detail": "/images/sunaar/products/sun-037-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "80780b43b3bf3542b204b8ca8ccf7793f2f99caec35978dbe95b972030ef13a5"
+    },
+    {
+      "id": "sun-038",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/01.webp",
+      "full": "/images/sunaar/products/sun-038-full.webp",
+      "detail": "/images/sunaar/products/sun-038-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "ea308beef22999a9557521db62abd82ee5cc96f19fdef2e839a1c95ae90c4a0f"
+    },
+    {
+      "id": "sun-039",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/02.webp",
+      "full": "/images/sunaar/products/sun-039-full.webp",
+      "detail": "/images/sunaar/products/sun-039-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "dfcee4dc89e3963656fd239e24b16b3b0dc6a3d7bd1cc2e33cacd08b5ae2e9fc"
+    },
+    {
+      "id": "sun-040",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/03.webp",
+      "full": "/images/sunaar/products/sun-040-full.webp",
+      "detail": "/images/sunaar/products/sun-040-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "9a8ec5d3f3bd5c4873f13006259547bbcba1b1864ce0689c024d9251fc270b0a"
+    },
+    {
+      "id": "sun-041",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/04.webp",
+      "full": "/images/sunaar/products/sun-041-full.webp",
+      "detail": "/images/sunaar/products/sun-041-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "6905c64b53cdc42b5accf7a34df56b14b6446358710b0023a8afc9452687a432"
+    },
+    {
+      "id": "sun-042",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/05.webp",
+      "full": "/images/sunaar/products/sun-042-full.webp",
+      "detail": "/images/sunaar/products/sun-042-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "dd15276d99561c8f2d537b73855eed6a501e049b18a91228e9e0f3f585bc1578"
+    },
+    {
+      "id": "sun-043",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/06.webp",
+      "full": "/images/sunaar/products/sun-043-full.webp",
+      "detail": "/images/sunaar/products/sun-043-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "62ad62c069c8cdc8a786af5686e82627b79ddbd6bf58b2969fb602d8780b8c8d"
+    },
+    {
+      "id": "sun-044",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/07.webp",
+      "full": "/images/sunaar/products/sun-044-full.webp",
+      "detail": "/images/sunaar/products/sun-044-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "c3b9d19f8cfbf8788f4a04c63bf27d85ff18b5c455da3108431e0196bb1d151a"
+    },
+    {
+      "id": "sun-045",
+      "collectionSlug": "diamond-love",
+      "source": "/images/sunaar/collections/diamond-love/08.webp",
+      "full": "/images/sunaar/products/sun-045-full.webp",
+      "detail": "/images/sunaar/products/sun-045-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "e562619effec73eabc2eb878f54e93462ca5021a78717e1ffde80c4da35dfd90"
+    },
+    {
+      "id": "sun-046",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/01.webp",
+      "full": "/images/sunaar/products/sun-046-full.webp",
+      "detail": "/images/sunaar/products/sun-046-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "26018498ad513ab6c49ae8bc12d884fb3e7ccf526157cb2de1cd3231311d8a6f"
+    },
+    {
+      "id": "sun-047",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/02.webp",
+      "full": "/images/sunaar/products/sun-047-full.webp",
+      "detail": "/images/sunaar/products/sun-047-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "087d8f22b3091908923ea52bf680d112a328e73e2edd111628ebd416eca4e4e9"
+    },
+    {
+      "id": "sun-048",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/03.webp",
+      "full": "/images/sunaar/products/sun-048-full.webp",
+      "detail": "/images/sunaar/products/sun-048-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "ab3c93bdda41fce7afafb96789d487e0703fcc01939a6517e04294a6996acf37"
+    },
+    {
+      "id": "sun-049",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/04.webp",
+      "full": "/images/sunaar/products/sun-049-full.webp",
+      "detail": "/images/sunaar/products/sun-049-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "709b7ee869422468f078cdbe646705e143cccf1a41cddd9e9a96dfad1a1136b2"
+    },
+    {
+      "id": "sun-050",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/05.webp",
+      "full": "/images/sunaar/products/sun-050-full.webp",
+      "detail": "/images/sunaar/products/sun-050-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "e80b9ed63773b25d45b6e6b0b3937b10286ebeb97f95cef3f63c3876d879d393"
+    },
+    {
+      "id": "sun-051",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/06.webp",
+      "full": "/images/sunaar/products/sun-051-full.webp",
+      "detail": "/images/sunaar/products/sun-051-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "f5a0fa57623c1bf500604fa058d473bb4ce6506d8fece750d5b39c7d1a2b145e"
+    },
+    {
+      "id": "sun-052",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/07.webp",
+      "full": "/images/sunaar/products/sun-052-full.webp",
+      "detail": "/images/sunaar/products/sun-052-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "05ec6ff190ffd10f345016015f7fca9a6a0a19f8b28d81aa9e6deb31f2dca45d"
+    },
+    {
+      "id": "sun-053",
+      "collectionSlug": "kundan-glory",
+      "source": "/images/sunaar/collections/kundan-glory/08.webp",
+      "full": "/images/sunaar/products/sun-053-full.webp",
+      "detail": "/images/sunaar/products/sun-053-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "285e96a5a64adb52eab02ca961baadcb7f469ecbf491de0cd943fb190ecc78a0"
+    },
+    {
+      "id": "sun-054",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/01.webp",
+      "full": "/images/sunaar/products/sun-054-full.webp",
+      "detail": "/images/sunaar/products/sun-054-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "aeae3e94c7582b6321fd6f6b0e5fb3abb98cf5fc4f90ac6e31f5f9e568716c41"
+    },
+    {
+      "id": "sun-055",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/02.webp",
+      "full": "/images/sunaar/products/sun-055-full.webp",
+      "detail": "/images/sunaar/products/sun-055-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "3fca29a18fc2ab58f3e491fcf05d8e6ef8a7ea8746234a6ad5a0d8c951a8a4b9"
+    },
+    {
+      "id": "sun-056",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/03.webp",
+      "full": "/images/sunaar/products/sun-056-full.webp",
+      "detail": "/images/sunaar/products/sun-056-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "ffbee13773a12a7d0a65e12f827a3a849a1163bd52800521decf1b6eff982652"
+    },
+    {
+      "id": "sun-057",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/04.webp",
+      "full": "/images/sunaar/products/sun-057-full.webp",
+      "detail": "/images/sunaar/products/sun-057-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "2ad8d557532c7476c41a55c2bd781bc1bd582e858da0bf1486d1ff1bc151d78f"
+    },
+    {
+      "id": "sun-058",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/05.webp",
+      "full": "/images/sunaar/products/sun-058-full.webp",
+      "detail": "/images/sunaar/products/sun-058-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "e668099d3f10357d6c3deb422ace90c97899287550b2573988d5907d05db0559"
+    },
+    {
+      "id": "sun-059",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/06.webp",
+      "full": "/images/sunaar/products/sun-059-full.webp",
+      "detail": "/images/sunaar/products/sun-059-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "317046a6dd2fbfeb19e35ddc64450afd645028879016c55688376f73fadc1e27"
+    },
+    {
+      "id": "sun-060",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/07.webp",
+      "full": "/images/sunaar/products/sun-060-full.webp",
+      "detail": "/images/sunaar/products/sun-060-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "cb2248bca8036a922ec7f1c8c3b8e01d8b6e73adff3dfe3a586aa9ad83dc1c6e"
+    },
+    {
+      "id": "sun-061",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/08.webp",
+      "full": "/images/sunaar/products/sun-061-full.webp",
+      "detail": "/images/sunaar/products/sun-061-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "45db521ca17e848fa091d7628af123f2cca1cbee144432f65b07bca5e58251c3"
+    },
+    {
+      "id": "sun-062",
+      "collectionSlug": "daily-bling",
+      "source": "/images/sunaar/collections/daily-bling/09.webp",
+      "full": "/images/sunaar/products/sun-062-full.webp",
+      "detail": "/images/sunaar/products/sun-062-detail.webp",
+      "detailTreatment": "Sharp attention crop from the same official image; not an alternate angle",
+      "sourceSha256": "c44396557fa1996eb081796a0d06b69343fea9fd3f34831302f8fe577122a27e"
+    }
+  ]
+}

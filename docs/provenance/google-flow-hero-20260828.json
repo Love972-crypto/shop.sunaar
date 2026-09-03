@@ -1,0 +1,60 @@
+{
+  "recordedAt": "2026-08-28T13:36:00+05:30",
+  "purpose": "Local Sunaar storefront hero replacement",
+  "source": {
+    "kind": "user-supplied Google Flow generation",
+    "originalFilename": "Assembling_luxury_jewellery_neck…_202608281322.mp4",
+    "archivedPath": "media/hero-source/google-flow-necklace-assembly-20260828.mp4",
+    "sha256": "c919c4433f270684cc907819ed041e1349815b10997b82a955e87f50f514b2aa",
+    "durationSeconds": 8,
+    "width": 1280,
+    "height": 720,
+    "frameRate": 24,
+    "videoCodec": "H.264 High",
+    "audio": "AAC stereo, removed from the website derivatives",
+    "watermark": "The source-visible Veo mark is retained; SynthID is not altered."
+  },
+  "derivatives": [
+    {
+      "role": "desktop hero",
+      "path": "public/videos/sunaar-hero-v1/hero-autoplay-desktop-preview-v1.mp4",
+      "sha256": "d67e2d0f6c81c5fcbfe9d290f74ad3797ac4759edcff2ba3126b8e164000473f",
+      "durationSeconds": 15,
+      "width": 1280,
+      "height": 720,
+      "frameRate": 30,
+      "videoCodec": "H.264 High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "treatment": "Optical-flow interpolation, 1.7x presentation-time stretch and final-frame hold; no creative recolour or product redesign."
+    },
+    {
+      "role": "mobile hero",
+      "path": "public/videos/sunaar-hero-v1/hero-autoplay-mobile-preview-v1.mp4",
+      "sha256": "5500d34c4a3a1ca9be8702bc3006bfefff4036498c6aba738cc08a90cc389e78",
+      "durationSeconds": 15,
+      "width": 720,
+      "height": 1280,
+      "frameRate": 30,
+      "videoCodec": "H.264 High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "treatment": "Full-width sharp source retained over a restrained blurred oxblood background so the necklace and source watermark remain visible without a destructive portrait crop."
+    }
+  ],
+  "fallbackFrames": {
+    "timesSeconds": [0, 3.3, 7.5, 11.5, 14.5],
+    "desktopPattern": "public/images/sunaar/flow-frames/hero-desktop-step-XX-v2.webp",
+    "mobilePattern": "public/images/sunaar/flow-frames/hero-mobile-step-XX-v2.webp"
+  },
+  "recoverableBackups": [
+    {
+      "path": "media/hero-source/hero-autoplay-desktop-before-flow-20260828.mp4",
+      "sha256": "db6356f18f6d13da50bc4605d2f4233273d0be8f0281e775d7bc85839b55890a"
+    },
+    {
+      "path": "media/hero-source/hero-autoplay-mobile-before-flow-20260828.mp4",
+      "sha256": "b2f92d1f2d235fbc4786dba0b54228547ed7c616d94306a61e316e8514d03a24"
+    }
+  ]
+}

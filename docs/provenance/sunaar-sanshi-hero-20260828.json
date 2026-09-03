@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-08-28T15:50:22+05:30",
+  "purpose": "Sunaar storefront desktop opening-film master",
+  "referenceBoundary": {
+    "url": "https://www.talwarsons.com/",
+    "usedFor": [
+      "model-led pacing",
+      "full-bleed desktop framing",
+      "restrained campaign presentation"
+    ],
+    "copiedAssets": false
+  },
+  "officialHeroIdentityReference": {
+    "url": "https://sunaar-bot.vercel.app/site/images/sanshi-hero-desktop-v1.webp",
+    "frozenPath": "media/hero-source/sunaar-bot/sanshi-hero-desktop-v1.webp",
+    "mediaLedgerPath": ".media/images/image_003.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 221418,
+    "sha256": "173d64b4709909e3afc0cab76c2dfad7a2ddc54937ae19d1101bcc55546be2d5",
+    "etag": "81656bce39e1df8feac44022b5483a4b",
+    "lastModified": "Fri, 28 Aug 2026 06:07:30 GMT"
+  },
+  "userSuppliedCampaignSource": {
+    "originalPath": "C:/Users/lovrpreet singh/Downloads/WhatsApp Video 2026-08-23 at 12.37.58.mp4",
+    "frozenPath": ".media/video/video_004.mp4",
+    "bytes": 75326825,
+    "sha256": "c6e7ca8c2196637c6298e368f5139c2b01eee57940a3065d3843c6619e96d33c",
+    "video": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 241,
+      "durationSeconds": 10.041667
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "layout": "The left 960x1080 half is clean model footage; the right half is a promotional card."
+  },
+  "desktopDerivative": {
+    "path": "public/videos/sunaar-hero-v2/hero-autoplay-desktop-sanshi-v2.mp4",
+    "bytes": 5237014,
+    "sha256": "347679693ec6bb7c532213e2dcc553f494c08412b9af5ba6c70e66309c444089",
+    "transform": {
+      "sourceCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 1080,
+        "removedContent": "right-side promotional card"
+      },
+      "timing": "Source timestamps multiplied by 1.5 and interpolated to 30 fps.",
+      "reframe": "Scale the clean 960x1080 model half to 1280x1440, then take a centred 1280x720 crop.",
+      "audio": "removed",
+      "encoding": "H.264 High, yuv420p, BT.709, two-pass 2800 kbps, fast-start"
+    },
+    "output": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "frames": 450,
+      "durationSeconds": 15,
+      "audioStreams": 0
+    },
+    "generationStatus": "deterministic recut; no generative model used"
+  },
+  "mobileDerivative": {
+    "path": "public/videos/sunaar-hero-v2/hero-autoplay-mobile-preview-v2.mp4",
+    "bytes": 2795612,
+    "sha256": "5500d34c4a3a1ca9be8702bc3006bfefff4036498c6aba738cc08a90cc389e78",
+    "status": "byte-identical versioned copy of the previously approved mobile assembly hero; mobile behavior is unchanged"
+  },
+  "desktopFallbacks": [
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-01-v3.webp",
+      "timeSeconds": 0,
+      "sha256": "d25d3c5f01cde8ac6d054682678c84928cee785a654532269d0e556e2e455d73"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-02-v3.webp",
+      "timeSeconds": 3.3,
+      "sha256": "46f5a945a249a0614f3336dadee97bf104333aa205a1c4d364258f758064cb18"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-03-v3.webp",
+      "timeSeconds": 7.5,
+      "sha256": "5ee774f68dfe37a335bbe048f06837a0078bf4025a56cfa9749a024b809a42e7"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-04-v3.webp",
+      "timeSeconds": 11.5,
+      "sha256": "9e6d286d45a427d10e120c333dcd28f7e6ab78e3d37da5d21c4242cc9832f29e"
+    },
+    {
+      "path": "public/images/sunaar/flow-frames/hero-desktop-step-05-v3.webp",
+      "timeSeconds": 14.5,
+      "sha256": "e50c92205937033154cee6b4666171b7d0bb571471a321ea8aeb765e3a533500"
+    }
+  ],
+  "safety": {
+    "liveOfferTextCarriedIntoStorefrontVideo": false,
+    "sourceAudioCarriedIntoStorefrontVideo": false,
+    "thirdPartyCreativeAssetCopied": false,
+    "paymentOrAvailabilityClaimAdded": false
+  }
+}

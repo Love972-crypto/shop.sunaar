@@ -1,0 +1,30 @@
+{
+  "name": "@sunaar/admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "npm run build --workspace @sunaar/contracts",
+    "dev": "next dev -p 3201",
+    "prebuild": "npm run build --workspace @sunaar/contracts",
+    "build": "next build",
+    "start": "next start -p 3201",
+    "pretest": "npm run build --workspace @sunaar/contracts",
+    "test": "tsx --test lib/*.test.ts",
+    "test:serve": "cross-env NEXT_PUBLIC_API_URL=http://127.0.0.1:4200/v1 npm run build && next start -p 3201 -H 127.0.0.1",
+    "pretypecheck": "npm run build --workspace @sunaar/contracts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sunaar/contracts": "file:../../packages/contracts",
+    "next": "^16.2.12",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "tsx": "4.22.1",
+    "typescript": "5.9.3"
+  }
+}

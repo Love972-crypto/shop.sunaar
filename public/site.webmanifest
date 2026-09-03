@@ -1,0 +1,20 @@
+{
+  "name": "Sunaar The Jeweller",
+  "short_name": "Sunaar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#160006",
+  "theme_color": "#160006",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

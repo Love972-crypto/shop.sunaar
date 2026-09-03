@@ -1,0 +1,47 @@
+{
+  "recordedAt": "2026-08-28",
+  "status": "local-demo",
+  "sourceComposition": "videos/sunaar-desktop-hero-hf-v4",
+  "constraints": {
+    "durationSeconds": 15,
+    "noZoom": true,
+    "noStretch": true,
+    "sourcePromotionPanelExcluded": true,
+    "mobileAssetChanged": false,
+    "deploymentPerformed": false
+  },
+  "master": {
+    "path": "videos/sunaar-desktop-hero-hf-v4/renders/sunaar-desktop-hero-master-v4.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 450,
+    "bytes": 21934688,
+    "sha256": "7d9f3e91eb55e94f711aaa82378979670c84ff144b7c1b43200abc7e5851fa31"
+  },
+  "storefrontDelivery": {
+    "path": "public/videos/sunaar-hero-v4/hero-autoplay-desktop-hf-v4.mp4",
+    "url": "/videos/sunaar-hero-v4/hero-autoplay-desktop-hf-v4.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frames": 450,
+    "durationSeconds": 15,
+    "fastStart": true,
+    "audio": false,
+    "bytes": 4621882,
+    "sha256": "51322e68e65a830f859acf223905d0d53c323606e406c033032a38d22fb2c2e8"
+  },
+  "rollbackDesktop": {
+    "path": "public/videos/sunaar-hero-v3/hero-autoplay-desktop-sanshi-face-safe-v3.mp4",
+    "bytes": 5198247,
+    "sha256": "a6d317d71d3cd8a57892bb5d60179bc8c063d064168671dd117e6e56d96b0897"
+  },
+  "preservedMobile": {
+    "path": "public/videos/sunaar-hero-v3/hero-autoplay-mobile-preview-v3.mp4",
+    "bytes": 2795612,
+    "sha256": "5500d34c4a3a1ca9be8702bc3006bfefff4036498c6aba738cc08a90cc389e78"
+  }
+}

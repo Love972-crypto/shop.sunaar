@@ -1,0 +1,9 @@
+ALTER TABLE `product_variants` DROP INDEX `product_variants_option_unique`;--> statement-breakpoint
+ALTER TABLE `cart_items` ADD `snapshot` json;--> statement-breakpoint
+ALTER TABLE `order_items` ADD `option_values` json;--> statement-breakpoint
+ALTER TABLE `order_items` ADD `option_signature` varchar(512);--> statement-breakpoint
+ALTER TABLE `order_items` ADD `specifications` json;--> statement-breakpoint
+ALTER TABLE `product_variants` ADD `option_values` json;--> statement-breakpoint
+ALTER TABLE `product_variants` ADD `option_signature` varchar(512);--> statement-breakpoint
+ALTER TABLE `products` ADD `metadata` json;--> statement-breakpoint
+ALTER TABLE `product_variants` ADD CONSTRAINT `product_variants_option_unique` UNIQUE(`product_id`,`option_signature`);

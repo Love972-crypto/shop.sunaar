@@ -1,0 +1,38 @@
+{
+  "name": "@sunaar/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.1 <23"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json && node scripts/write-build-identity.mjs",
+    "start": "node dist/server.js",
+    "worker": "node dist/worker.js",
+    "worker:dev": "tsx watch src/worker.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test --test-timeout=30000 --test-concurrency=1 test/config.test.ts test/seed-catalog.test.ts test/auth-security.test.ts test/worker-runtime.test.ts test/worker-process.test.ts test/api.integration.test.ts",
+    "test:compiled-processes": "node --test --test-timeout=30000 test/compiled-process.test.mjs",
+    "test:mysql": "tsx --test --test-timeout=30000 --test-concurrency=1 test/mysql.integration.test.ts",
+    "test:mailpit": "tsx --test --test-timeout=30000 test/mailpit.integration.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/cors": "^11.1.0",
+    "@fastify/helmet": "^13.0.2",
+    "@fastify/rate-limit": "^10.3.0",
+    "@sunaar/contracts": "file:../../packages/contracts",
+    "@sunaar/database": "file:../../packages/database",
+    "fastify": "^5.6.2",
+    "nodemailer": "^9.0.3",
+    "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.19",
+    "@types/nodemailer": "^8.0.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

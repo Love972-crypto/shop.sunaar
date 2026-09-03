@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schemas.openai.com/premium-ui/v1.json",
+  "version": 1,
+  "project": {
+    "name": "Sunaar The Jeweller",
+    "surface": "hybrid",
+    "locale": "en-IN",
+    "launchReady": false
+  },
+  "runtimeTokenOwners": [
+    "app/globals.css",
+    "app/brand-prelude.css"
+  ],
+  "scopedVisualModules": ["app/storefront-redesign.css"],
+  "contracts": {
+    "visual": "DESIGN.md",
+    "behavior": "UX-CONTRACT.md"
+  },
+  "identity": {
+    "lockup": "public/images/sunaar/sunaar-brand-lockup.png",
+    "lockupSha256": "5b0e4873e63ff3ce9cf9a7f700839f93a7dcc02d83c53ca969da9f0de5a65466",
+    "favicons": [
+      "public/favicon.svg",
+      "public/favicon.ico",
+      "public/apple-touch-icon.png",
+      "public/site.webmanifest"
+    ]
+  },
+  "routeGroups": {
+    "brand": ["/", "/story", "/collections/[slug]", "/stores", "/stores/[slug]"],
+    "product": ["/shop", "/search", "/product/[slug]", "/wishlist", "/cart", "/checkout", "/order/success"],
+    "admin": ["apps/admin"]
+  },
+  "catalogue": {
+    "collections": 8,
+    "products": 62,
+    "variants": 201,
+    "provenance": "docs/provenance/sunaar-v7-collection-gallery-provenance.json",
+    "specificationStatus": "synthetic"
+  },
+  "siteBridge": {
+    "mainSiteEnvironmentKey": "NEXT_PUBLIC_MAIN_SITE_URL",
+    "shopDomain": "shop.sunaarbystj.com",
+    "deploymentStatus": "local-only"
+  },
+  "demoSafety": {
+    "requiredLabels": ["Demo", "Add to demo Bag", "Demo checkout", "Demo COD", "Razorpay test intent"],
+    "forbidden": ["live-payment", "merchant-offers", "production-shipment", "verified-certification-claim"]
+  },
+  "resilience": {
+    "storeRefreshMinutes": 15,
+    "storeFailureBackoffMinutes": 1,
+    "assistantTimeoutSeconds": 30,
+    "guestState": "server-session"
+  },
+  "compatibilityBridges": [
+    "Legacy apparel-named MySQL columns remain repository-only until migration/backfill closure."
+  ],
+  "auditGates": [
+    "designmd-lint",
+    "eslint",
+    "audit:sunaar",
+    "typecheck",
+    "contract-tests",
+    "database-tests",
+    "api-tests",
+    "build-all",
+    "browser-matrix",
+    "demo-safety-scan"
+  ]
+}

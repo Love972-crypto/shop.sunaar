@@ -1,0 +1,44 @@
+{
+  "recordedAt": "2026-08-27T00:00:00+05:30",
+  "output": "outputs/sunaar-storefront",
+  "shopWeb": {
+    "path": "E:\\Codex\\2026-06-18\\files-mentioned-by-the-user-codex\\work\\lumeine-storefront",
+    "branch": "day23-world-class-upgrade",
+    "head": "4ad110cdd7d21a202961b726fbf9e553853a910c",
+    "tree": "bd36b2b63cc3ca69943a4800ea6339927874c15a",
+    "trackedStatusSha256": "87a71861779490143bdf24d37811cc558de3f96d3794a288ac6b84535dbe87a4",
+    "trackedDiffSha1": "4349aae37939db77f5835649ac9144b222437399",
+    "trackedDirtyFiles": [
+      "app/globals.css",
+      "components/brand-prelude.tsx",
+      "components/product-card.tsx",
+      "components/thread-reveal-hero.tsx",
+      "package.json",
+      "scripts/patch-vinext-static-stream.mjs",
+      "tests/e2e/brand-prelude.spec.ts",
+      "tests/e2e/home-motion.spec.ts",
+      "tests/rendered-html.test.mjs"
+    ],
+    "includedUntrackedRuntime": [
+      "lib/hero-autoplay.ts",
+      "public/videos/",
+      "hero/video scripts and tests"
+    ]
+  },
+  "sunaarBot": {
+    "path": "E:\\Codex\\2026-06-20\\kya-hu\\outputs\\sunaar-bot",
+    "branch": "cinematic-header-preview",
+    "head": "f49365b3031607f0b80494be728cdcc69cb03c72",
+    "trackedStatusSha256": "7a3210e0bfe97abb69b61b645bb6822d3d734bf48504ceb23c36dc76cff71f93",
+    "trackedDiffSha1": "b324f866a3166709afaef34cd3029b468fe70a6f",
+    "publishedSnapshot": "v7"
+  },
+  "excluded": [
+    ".git",
+    "dependencies",
+    "caches",
+    "temporary files",
+    "QA evidence and generated audit artifacts"
+  ],
+  "sourceReposMutated": false
+}

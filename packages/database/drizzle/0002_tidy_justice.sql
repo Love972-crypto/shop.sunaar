@@ -1,0 +1,3 @@
+ALTER TABLE `payments` MODIFY COLUMN `status` enum('not_required','pending','authorized','captured','failed','partially_refunded','refunded') NOT NULL DEFAULT 'pending';--> statement-breakpoint
+ALTER TABLE `refunds` MODIFY COLUMN `status` enum('created','pending','processed','failed') NOT NULL DEFAULT 'created';--> statement-breakpoint
+ALTER TABLE `refunds` ADD `restock_requested` boolean DEFAULT false NOT NULL;
