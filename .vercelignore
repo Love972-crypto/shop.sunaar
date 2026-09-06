@@ -31,8 +31,8 @@ tmp/
 .data/
 **/.data/
 .media/
-media/
-videos/
+/media/
+/videos/
 coverage/
 **/coverage/
 test-results/
