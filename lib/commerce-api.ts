@@ -311,6 +311,10 @@ function mapCollection(value: ApiCollection): Collection {
 }
 
 async function request<T>(path: string, signal?: AbortSignal): Promise<T> {
+  if (process.env.VERCEL === "1" && !process.env.COMMERCE_API_URL && !process.env.NEXT_PUBLIC_API_URL) {
+    // Use the published catalogue snapshot until a hosted commerce API is configured.
+    throw new CommerceApiError("Hosted commerce is not configured for this catalogue preview.", 503);
+  }
   let response: Response;
   try {
     response = await fetch(`${apiBase}${path}`, {

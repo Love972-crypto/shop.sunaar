@@ -146,6 +146,9 @@ export type StoreDirectoryReadOptions = {
 export async function getSunaarStoreDirectory(options: StoreDirectoryReadOptions = {}) {
   const now = options.now ?? Date.now();
   const state = cacheState();
+  if (process.env.VERCEL === "1" && !process.env.SUNAAR_BOT_API_URL && !options.fetchImpl) {
+    return state.current;
+  }
   if (now < state.expiresAt || now < state.retryAt) return state.current;
   if (state.inFlight) return state.inFlight;
 

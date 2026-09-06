@@ -1,4 +1,5 @@
-const fallbackSiteUrl = "http://localhost:3200";
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+const fallbackSiteUrl = vercelHost ? `https://${vercelHost}` : "http://localhost:3200";
 
 export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL ?? fallbackSiteUrl);
 

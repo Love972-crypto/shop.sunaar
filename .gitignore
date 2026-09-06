@@ -91,3 +91,6 @@ next-env.d.ts
 
 # generated high-resolution masters; deploy the optimized WebP derivatives
 /public/images/**/*.png
+# Runtime assets must also survive a fresh Git-based Vercel deployment.
+!/public/images/sunaar/sunaar-brand-lockup.png
+!/public/images/sunaar/flow-hero-inputs-v1/sunaar-talwarsons-first-frame-sharp-profile-v2.png

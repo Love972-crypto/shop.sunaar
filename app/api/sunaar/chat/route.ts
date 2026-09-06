@@ -35,6 +35,9 @@ export async function POST(request: Request) {
   if (Boolean(sessionId) !== Boolean(sessionToken)) {
     return failure(400, "INVALID_SESSION", "Session ID and token must be supplied together.");
   }
+  if (process.env.VERCEL === "1" && !process.env.SUNAAR_BOT_API_URL) {
+    return failure(503, "ASSISTANT_OFFLINE", "Sunaar's assistant is temporarily unavailable. Please use WhatsApp.");
+  }
 
   const approvedBody = {
     message,

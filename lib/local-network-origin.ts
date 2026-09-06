@@ -42,5 +42,7 @@ export function resolveLocalApiBase(
     }
   }
   if (!browserLocation) return "http://127.0.0.1:4200/v1";
+  // Hosted catalogue previews must never try to reach a visitor's port 4200.
+  if (!isLocalNetworkHostname(browserLocation.hostname)) return "/v1";
   return `${browserLocation.protocol}//${browserLocation.hostname}:4200/v1`;
 }
